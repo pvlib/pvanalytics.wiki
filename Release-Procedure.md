@@ -6,7 +6,7 @@ Sometimes issues and PRs accidentally get omitted from [milestones](https://gith
 
 ## Create a finalization PR
 
-Oftentimes there is some minor cleanup necessary before the package is actually ready to be released.  We typically open a "vX.Y.Z" PR for whatever miscellaneous items need to be done.  See examples for previous versions here: https://github.com/pvlib/pvanalytics/issues?q=label%3Arelease+is%3Aclosed
+Oftentimes there is some minor cleanup necessary before the package is actually ready to be released.  We typically open a "vX.Y.Z" PR for whatever miscellaneous items need to be done.  See examples for previous versions here: https://github.com/pvlib/pvanalytics/issues?q=label%3Arelease
 
 Common to-do items:
 
