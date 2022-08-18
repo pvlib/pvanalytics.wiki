@@ -33,7 +33,7 @@ If things went south, you can also build the dist and upload it to PyPI manually
 
 ## Verify new release
 
-Once it's on PyPI, create a fresh virtual environment (e.g. `conda create -n pvanalytics-release-test python=3.7`), install the new version (`pip install pvanalytics`), and make sure the installation results in a valid package (`python -c "import pvanalytics"`).  It's also a good idea to verify that it passes the test suite.  You can do the same with `pvanalytics[optional]` if you like.
+Once it's on PyPI, create and activate a fresh virtual environment (e.g. `conda create -n pvanalytics-release-test python=3.7`, `conda activate pvanalytics-release-test`), install the new version (`pip install pvanalytics`), and make sure the installation results in a valid package (`python -c "import pvanalytics"`).  It's also a good idea to verify that it passes the test suite.  You can do the same with `pvanalytics[optional]` if you like.
 
 ## Zenodo integration
 
