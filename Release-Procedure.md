@@ -31,6 +31,10 @@ Once the upload is complete, you should see the new version and distribution fil
 
 If things went south, you can also build the dist and upload it to PyPI manually.  See pvlib's docs: https://github.com/pvlib/pvlib-python/wiki/Release-procedures#manual-upload-to-pypi
 
+## Verify new release
+
+Once it's on PyPI, create a fresh virtual environment (e.g. `conda create -n pvanalytics-release-test python=3.7`), install the new version (`pip install pvanalytics`), and make sure the installation results in a valid package (`python -c "import pvanalytics"`).  It's also a good idea to verify that it passes the test suite.  You can do the same with `pvanalytics[optional]` if you like.
+
 ## Zenodo integration
 
 The Zenodo integration should automatically detect and import the new version.  You can verify that it worked by going here: https://doi.org/10.5281/zenodo.6110569
